@@ -1,0 +1,33 @@
+{
+  "name": "chat-pro-backend",
+  "version": "1.0.0",
+  "description": "RAG Chatbot Backend with Node.js and Gemini",
+  "main": "src/server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "load-data": "node src/scripts/loadData.js",
+    "build": "npm run load-data"
+  },
+  "keywords": ["chatbot", "rag", "gemini", "ai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "vectra": "^0.9.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
+
+
+
